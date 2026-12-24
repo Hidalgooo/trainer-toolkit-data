@@ -1,0 +1,54 @@
+move	normal	Max Strike
+move	fire	Max Flare
+move	water	Max Geyser
+move	grass	Max Overgrowth
+move	electric	Max Lightning
+move	ice	Max Hailstorm
+move	fighting	Max Knuckle
+move	poison	Max Ooze
+move	ground	Max Quake
+move	flying	Max Airstream
+move	psychic	Max Mindstorm
+move	bug	Max Flutterby
+move	rock	Max Rockfall
+move	ghost	Max Phantasm
+move	dragon	Max Wyrmwind
+move	dark	Max Darkness
+move	steel	Max Steelspike
+move	fairy	Max Starfall
+gmax	Venusaur	grass
+gmax	Charizard	fire
+gmax	Blastoise	water
+gmax	Butterfree	bug
+gmax	Pikachu	electric
+gmax	Meowth	normal
+gmax	Machamp	fighting
+gmax	Gengar	ghost
+gmax	Kingler	water
+gmax	Lapras	ice
+gmax	Eevee	normal
+gmax	Snorlax	normal
+gmax	Garbodor	poison
+gmax	Melmetal	steel
+gmax	Rillaboom	grass
+gmax	Cinderace	fire
+gmax	Inteleon	water
+gmax	Corviknight	flying
+gmax	Orbeetle	psychic
+gmax	Drednaw	water
+gmax	Coalossal	rock
+gmax	Flapple	grass
+gmax	Appletun	grass
+gmax	Sandaconda	ground
+gmax	Toxtricity	electric
+gmax	Centiskorch	fire
+gmax	Hatterene	fairy
+gmax	Grimmsnarl	dark
+gmax	Alcremie	fairy
+gmax	Copperajah	steel
+gmax	Duraludon	dragon
+form	Sandshrew	Sandshrew (Alolan)
+form	Sandslash	Sandslash (Alolan)
+own	Eternatus	Dynamax Cannon	dragon	350
+own	Zacian (Crowned Sword)	Behemoth Blade	steel	250
+own	Zamazenta (Crowned Shield)	Behemoth Bash	steel	250

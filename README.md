@@ -1,0 +1,18 @@
+# Trainer Toolkit data
+
+Raid bosses, moves and Pokemon for the **Update data** button of the Trainer Toolkit app.
+
+**[Get the newest data file](../../releases/latest/download/TrainerToolkit-data.json)**
+
+Twice a day GitHub looks at the sources below. When something changed, it makes a new file and puts it under *Releases*. If the sources do not agree on something, that part is left out and the run is marked as failed once, so that someone takes a look.
+
+## Thanks to
+
+- [Leek Duck](https://leekduck.com), by way of [ScrapedDuck](https://github.com/bigfoott/ScrapedDuck): raid bosses
+- [PvPoke](https://github.com/pvpoke/pvpoke): Pokemon and their moves
+- [PokeMiners](https://github.com/PokeMiners/game_masters): move and Pokemon numbers from the game
+- [PokeAPI sprites](https://github.com/PokeAPI/sprites): pictures
+- [PoGoAPI](https://pogoapi.net): catch rates, special moves, legendaries
+- [Bulbapedia](https://bulbapedia.bulbagarden.net): raid history and Mega Pokemon
+
+A fan-made project, not connected to Niantic, Scopely or The Pokemon Company. Free, without ads.

@@ -1,0 +1,438 @@
+Articuno	5	
+Azelf	5	
+Blacephalon	5	
+Buzzwole	5	
+Celesteela	5	
+Cobalion	5	
+Cresselia	5	
+Darkrai	5	
+Deoxys	5	
+Deoxys (Attack)	5	
+Deoxys (Defense)	5	
+Deoxys (Speed)	5	
+Dialga	5	
+Dialga (Origin)	5	
+Enamorus (Incarnate)	5	
+Enamorus (Therian)	5	
+Entei	5	
+Genesect	5	
+Genesect (Burn)	5	
+Genesect (Chill)	5	
+Genesect (Douse)	5	
+Genesect (Shock)	5	
+Giratina (Altered)	5	
+Giratina (Origin)	5	
+Groudon	5	
+Guzzlord	5	
+Heatran	5	
+Ho-Oh	5	
+Kartana	5	
+Kyogre	5	
+Kyurem	5	
+Kyurem (Black)	5	
+Kyurem (White)	5	
+Landorus (Incarnate)	5	
+Landorus (Therian)	5	
+Latias	5	
+Latios	5	
+Lugia	5	
+Lunala	5	
+Mesprit	5	
+Mewtwo (Armored)	5	
+Moltres	5	
+Necrozma	5	
+Necrozma (Dawn Wings)	5	
+Necrozma (Dusk Mane)	5	
+Nihilego	5	
+Palkia	5	
+Palkia (Origin)	5	
+Pheromosa	5	
+Raikou	5	
+Rayquaza	5	
+Regice	5	
+Regidrago	5	
+Regieleki	5	
+Regigigas	5	
+Regirock	5	
+Registeel	5	
+Reshiram	5	
+Solgaleo	5	
+Stakataka	5	
+Suicune	5	
+Tapu Bulu	5	
+Tapu Fini	5	
+Tapu Koko	5	
+Tapu Lele	5	
+Terrakion	5	
+Thundurus (Incarnate)	5	
+Thundurus (Therian)	5	
+Tornadus (Incarnate)	5	
+Tornadus (Therian)	5	
+Uxie	5	
+Virizion	5	
+Xerneas	5	
+Xurkitree	5	
+Yveltal	5	
+Zacian (Crowned Sword)	5	
+Zacian (Hero)	5	
+Zamazenta (Crowned Shield)	5	
+Zamazenta (Hero)	5	
+Zapdos	5	
+Zekrom	5	
+Cresselia	5	S
+Darkrai	5	S
+Dialga	5	S
+Entei	5	S
+Giratina (Altered)	5	S
+Groudon	5	S
+Heatran	5	S
+Ho-Oh	5	S
+Landorus (Incarnate)	5	S
+Latias	5	S
+Latios	5	S
+Lugia	5	S
+Palkia	5	S
+Raikou	5	S
+Regigigas	5	S
+Thundurus (Incarnate)	5	S
+Tornadus (Incarnate)	5	S
+Groudon (Primal)	L	
+Kyogre (Primal)	L	
+Latias (Mega)	L	
+Latios (Mega)	L	
+Clefable (Mega)	S	
+Mewtwo (Mega X)	S	
+Mewtwo (Mega Y)	S	
+Abomasnow (Mega)	M	
+Absol (Mega)	M	
+Aerodactyl (Mega)	M	
+Aggron (Mega)	M	
+Alakazam (Mega)	M	
+Altaria (Mega)	M	
+Ampharos (Mega)	M	
+Audino (Mega)	M	
+Banette (Mega)	M	
+Beedrill (Mega)	M	
+Blastoise (Mega)	M	
+Blaziken (Mega)	M	
+Camerupt (Mega)	M	
+Chandelure (Mega)	M	
+Charizard (Mega X)	M	
+Charizard (Mega Y)	M	
+Dragonite (Mega)	M	
+Falinks (Mega)	M	
+Gallade (Mega)	M	
+Garchomp (Mega)	M	
+Gardevoir (Mega)	M	
+Gengar (Mega)	M	
+Glalie (Mega)	M	
+Gyarados (Mega)	M	
+Heracross (Mega)	M	
+Houndoom (Mega)	M	
+Kangaskhan (Mega)	M	
+Lopunny (Mega)	M	
+Lucario (Mega)	M	
+Malamar (Mega)	M	
+Manectric (Mega)	M	
+Mawile (Mega)	M	
+Medicham (Mega)	M	
+Metagross (Mega)	M	
+Pidgeot (Mega)	M	
+Pinsir (Mega)	M	
+Raichu (Mega X)	M	
+Raichu (Mega Y)	M	
+Sableye (Mega)	M	
+Salamence (Mega)	M	
+Sceptile (Mega)	M	
+Scizor (Mega)	M	
+Sharpedo (Mega)	M	
+Skarmory (Mega)	M	
+Slowbro (Mega)	M	
+Starmie (Mega)	M	
+Steelix (Mega)	M	
+Swampert (Mega)	M	
+Tyranitar (Mega)	M	
+Venusaur (Mega)	M	
+Victreebel (Mega)	M	
+Aerodactyl	3	
+Aggron	3	
+Ampharos	3	
+Arcanine	3	
+Arcanine (Hisuian)	3	
+Avalugg (Hisuian)	3	
+Azumarill	3	
+Banette	3	
+Beartic	3	
+Blastoise	3	
+Bombirdier	3	
+Braviary (Hisuian)	3	
+Breloom	3	
+Cetitan	3	
+Charizard	3	
+Charjabug	3	
+Corvisquire	3	
+Decidueye (Hisuian)	3	
+Delcatty	3	
+Dhelmise	3	
+Diggersby	3	
+Dondozo	3	
+Dragonite	3	
+Drampa	3	
+Druddigon	3	
+Dugtrio	3	
+Dugtrio (Alolan)	3	
+Duraludon	3	
+Excadrill	3	
+Falinks	3	
+Flygon	3	
+Gallade	3	
+Garchomp	3	
+Gardevoir	3	
+Gengar	3	
+Gothitelle	3	
+Greedent	3	
+Gyarados	3	
+Hippowdon	3	
+Hitmonchan	3	
+Honchkrow	3	
+Houndoom	3	
+Jynx	3	
+Klawf	3	
+Kleavor	3	
+Lapras	3	
+Lilligant (Hisuian)	3	
+Machamp	3	
+Magcargo	3	
+Magmar	3	
+Marowak (Alolan)	3	
+Meowscarada	3	
+Miltank	3	
+Mr. Mime (Galarian)	3	
+Nidoking	3	
+Nidoqueen	3	
+Nidorino	3	
+Noctowl	3	
+Nuzleaf	3	
+Onix	3	
+Orthworm	3	
+Passimian	3	
+Piloswine	3	
+Pinsir	3	
+Quaquaval	3	
+Raichu	3	
+Raichu (Alolan)	3	
+Rapidash	3	
+Raticate	3	
+Rillaboom	3	
+Samurott (Hisuian)	3	
+Scizor	3	
+Scolipede	3	
+Scyther	3	
+Shiftry	3	
+Skarmory	3	
+Skeledirge	3	
+Sneasel (Hisuian)	3	
+Snorlax	3	
+Staraptor	3	
+Starmie	3	
+Swadloon	3	
+Swanna	3	
+Swellow	3	
+Togetic	3	
+Torterra	3	
+Toxtricity	3	
+Turtonator	3	
+Typhlosion (Hisuian)	3	
+Umbreon	3	
+Vaporeon	3	
+Venusaur	3	
+Vibrava	3	
+Vileplume	3	
+Weezing	3	
+Weezing (Galarian)	3	
+Wyrdeer	3	
+Yanma	3	
+Zebstrika	3	
+Aerodactyl	3	S
+Drapion	3	S
+Gligar	3	S
+Graveler	3	S
+Hitmonchan	3	S
+Hitmonlee	3	S
+Hitmontop	3	S
+Kirlia	3	S
+Lampent	3	S
+Lapras	3	S
+Marowak (Alolan)	3	S
+Ninetales	3	S
+Onix	3	S
+Primeape	3	S
+Quagsire	3	S
+Sandslash (Alolan)	3	S
+Scyther	3	S
+Snorlax	3	S
+Stantler	3	S
+Amaura	1	
+Anorith	1	
+Archen	1	
+Axew	1	
+Bagon	1	
+Beldum	1	
+Blipbug	1	
+Bronzor	1	
+Bruxish	1	
+Bulbasaur	1	
+Charmander	1	
+Chimecho	1	
+Clamperl	1	
+Clauncher	1	
+Clefairy	1	
+Combee	1	
+Corphish	1	
+Cottonee	1	
+Cranidos	1	
+Cubone	1	
+Cutiefly	1	
+Darumaka	1	
+Darumaka (Galarian)	1	
+Dedenne	1	
+Deino	1	
+Doduo	1	
+Dratini	1	
+Drilbur	1	
+Dunsparce	1	
+Dwebble	1	
+Ekans	1	
+Electabuzz	1	
+Elgyem	1	
+Emolga	1	
+Espurr	1	
+Farfetch'd (Galarian)	1	
+Feebas	1	
+Fidough	1	
+Foongus	1	
+Frigibax	1	
+Frillish	1	
+Gastly	1	
+Geodude (Alolan)	1	
+Gible	1	
+Glameow	1	
+Gligar	1	
+Goomy	1	
+Gossifleur	1	
+Greavard	1	
+Grimer	1	
+Grimer (Alolan)	1	
+Grookey	1	
+Growlithe (Hisuian)	1	
+Gulpin	1	
+Hatenna	1	
+Honedge	1	
+Houndour	1	
+Impidimp	1	
+Jangmo-o	1	
+Kabuto	1	
+Klink	1	
+Krabby	1	
+Larvitar	1	
+Lileep	1	
+Litten	1	
+Litwick	1	
+Machop	1	
+Makuhita	1	
+Marill	1	
+Meditite	1	
+Meowth	1	
+Meowth (Galarian)	1	
+Minccino	1	
+Nincada	1	
+Omanyte	1	
+Pawmi	1	
+Phantump	1	
+Pikachu	1	
+Pineco	1	
+Poliwag	1	
+Poltchageist	1	
+Ponyta	1	
+Ponyta (Galarian)	1	
+Psyduck	1	
+Qwilfish (Hisuian)	1	
+Rattata (Alolan)	1	
+Rhyhorn	1	
+Rockruff	1	
+Rookidee	1	
+Rufflet	1	
+Sandshrew (Alolan)	1	
+Sandygast	1	
+Scorbunny	1	
+Scraggy	1	
+Sewaddle	1	
+Shieldon	1	
+Sinistea	1	
+Skiddo	1	
+Slowpoke (Galarian)	1	
+Smoliv	1	
+Snorunt	1	
+Sobble	1	
+Spoink	1	
+Squirtle	1	
+Starly	1	
+Stunfisk (Galarian)	1	
+Stunky	1	
+Swablu	1	
+Tatsugiri (Curly)	1	
+Tatsugiri (Droopy)	1	
+Tatsugiri (Stretchy)	1	
+Teddiursa	1	
+Timburr	1	
+Tinkatink	1	
+Tirtouga	1	
+Tynamo	1	
+Tyrunt	1	
+Vanillite	1	
+Voltorb (Hisuian)	1	
+Vullaby	1	
+Vulpix	1	
+Vulpix (Alolan)	1	
+Wimpod	1	
+Wobbuffet	1	
+Woobat	1	
+Wurmple	1	
+Yamper	1	
+Zigzagoon (Galarian)	1	
+Aipom	1	S
+Bagon	1	S
+Beldum	1	S
+Bellsprout	1	S
+Cacnea	1	S
+Croagunk	1	S
+Darumaka	1	S
+Dratini	1	S
+Drowzee	1	S
+Gastly	1	S
+Gible	1	S
+Golett	1	S
+Grubbin	1	S
+Horsea	1	S
+Inkay	1	S
+Joltik	1	S
+Larvitar	1	S
+Machop	1	S
+Mankey	1	S
+Phanpy	1	S
+Phantump	1	S
+Porygon	1	S
+Ralts	1	S
+Sableye	1	S
+Shieldon	1	S
+Slowpoke	1	S
+Snover	1	S
+Spheal	1	S
+Torchic	1	S
+Totodile	1	S
+Yamask	1	S
+Wooloo	1	
+Rolycoly	1	
+Sudowoodo	3	
+Tangrowth	3	
+Clodsire	3	

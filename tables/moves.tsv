@@ -1,0 +1,326 @@
+ACID_FAST	Acid	poison	11.0	1000	10
+ACID_SPRAY	Acid Spray	poison	20.0	3000	50
+ACROBATICS	Acrobatics	flying	100.0	2000	100
+AEGISLASH_CHARGE_AIR_SLASH_FAST	Air Slash	flying	12.0	1000	8
+AEGISLASH_CHARGE_PSYCHO_CUT_FAST	Psycho Cut	psychic	4.0	500	7
+AERIAL_ACE	Aerial Ace	flying	55.0	2500	33
+AEROBLAST	Aeroblast	flying	180.0	3500	100
+AIR_CUTTER	Air Cutter	flying	55.0	2500	50
+AIR_SLASH_FAST	Air Slash	flying	12.0	1000	8
+ANCIENT_POWER	Ancient Power	rock	70.0	3500	33
+AQUA_JET	Aqua Jet	water	45.0	2500	33
+AQUA_STEP	Aqua Step	water	55.0	3500	33
+AQUA_TAIL	Aqua Tail	water	50.0	2000	33
+ASTONISH_FAST	Astonish	ghost	7.0	1000	13
+AURA_SPHERE	Aura Sphere	fighting	100.0	2000	50
+AURA_WHEEL_ELECTRIC	Aura Wheel	electric	100.0	2500	50
+AURORA_BEAM	Aurora Beam	ice	80.0	3500	50
+AVALANCHE	Avalanche	ice	85.0	2500	50
+BEAK_BLAST	Beak Blast	flying	125.0	2500	50
+BEHEMOTH_BASH	Behemoth Bash	steel	125.0	1500	50
+BEHEMOTH_BLADE	Behemoth Blade	steel	200.0	3500	100
+BITE_FAST	Bite	dark	6.0	500	4
+BLAST_BURN	Blast Burn	fire	120.0	3500	50
+BLAZE_KICK	Blaze Kick	fire	40.0	1000	33
+BLEAKWIND_STORM	Bleakwind Storm	flying	150.0	2500	100
+BLIZZARD	Blizzard	ice	130.0	3000	100
+BODY_SLAM	Body Slam	normal	50.0	2000	33
+BONE_CLUB	Bone Club	ground	40.0	1500	33
+BOOMBURST	Boomburst	normal	150.0	2500	100
+BRAVE_BIRD	Brave Bird	flying	130.0	2000	100
+BREAKING_SWIPE	Breaking Swipe	dragon	45.0	1000	33
+BRICK_BREAK	Brick Break	fighting	40.0	1500	33
+BRINE	Brine	water	65.0	2500	50
+BRUTAL_SWING	Brutal Swing	dark	65.0	2000	33
+BUBBLE_BEAM	Bubble Beam	water	45.0	2000	33
+BUBBLE_FAST	Bubble	water	10.0	1000	12
+BUG_BITE_FAST	Bug Bite	bug	5.0	500	6
+BUG_BUZZ	Bug Buzz	bug	95.0	3500	50
+BULLDOZE	Bulldoze	ground	80.0	3500	50
+BULLET_PUNCH_FAST	Bullet Punch	steel	10.0	1000	11
+BULLET_SEED_FAST	Bullet Seed	grass	7.0	1000	13
+CHARGE_BEAM_FAST	Charge Beam	electric	7.0	1000	14
+CHARM_FAST	Charm	fairy	20.0	1500	11
+CHILLING_WATER	Chilling Water	water	65.0	3500	33
+CLANGING_SCALES	Clanging Scales	dragon	120.0	3500	100
+CLOSE_COMBAT	Close Combat	fighting	105.0	2500	100
+CONFUSION_FAST	Confusion	psychic	19.0	1500	14
+COUNTER_FAST	Counter	fighting	13.0	1000	9
+CRABHAMMER	Crabhammer	water	85.0	2000	50
+CROSS_CHOP	Cross Chop	fighting	50.0	1500	50
+CROSS_POISON	Cross Poison	poison	40.0	1500	33
+CRUNCH	Crunch	dark	65.0	3000	33
+CRUSH_GRIP	Crush Grip	normal	210.0	2000	100
+CUT_FAST	Cut	normal	5.0	500	5
+DARKEST_LARIAT	Darkest Lariat	dark	80.0	2000	50
+DARK_PULSE	Dark Pulse	dark	80.0	3000	50
+DAZZLING_GLEAM	Dazzling Gleam	fairy	100.0	3500	50
+DIG	Dig	ground	100.0	4500	50
+DISARMING_VOICE	Disarming Voice	fairy	70.0	4000	33
+DISCHARGE	Discharge	electric	65.0	2500	33
+DIVE	Dive	water	70.0	3300	33
+DOOM_DESIRE	Doom Desire	steel	65.0	1500	33
+DOUBLE_IRON_BASH	Double Iron Bash	steel	70.0	2000	33
+DOUBLE_KICK_FAST	Double Kick	fighting	10.0	1000	13
+DRACO_METEOR	Draco Meteor	dragon	150.0	3500	100
+DRAGON_ASCENT	Dragon Ascent	flying	140.0	3500	50
+DRAGON_BREATH_FAST	Dragon Breath	dragon	6.0	500	4
+DRAGON_CLAW	Dragon Claw	dragon	45.0	1500	33
+DRAGON_ENERGY	Dragon Energy	dragon	155.0	3500	50
+DRAGON_PULSE	Dragon Pulse	dragon	90.0	3500	50
+DRAGON_TAIL_FAST	Dragon Tail	dragon	14.0	1000	8
+DRAINING_KISS	Draining Kiss	fairy	60.0	2500	50
+DRAIN_PUNCH	Drain Punch	fighting	50.0	2500	33
+DRILL_PECK	Drill Peck	flying	70.0	2500	33
+DRILL_RUN	Drill Run	ground	85.0	3000	50
+DRUM_BEATING	Drum Beating	grass	115.0	4500	33
+DYNAMAX_CANNON	Dynamax Cannon	dragon	215.0	1500	100
+DYNAMIC_PUNCH	Dynamic Punch	fighting	85.0	2500	50
+EARTHQUAKE	Earthquake	ground	140.0	3500	100
+EARTH_POWER	Earth Power	ground	100.0	3500	50
+EMBER_FAST	Ember	fire	10.0	1000	10
+ENERGY_BALL	Energy Ball	grass	90.0	4000	50
+EXTRASENSORY_FAST	Extrasensory	psychic	11.0	1000	11
+FAIRY_WIND_FAST	Fairy Wind	fairy	9.0	1000	13
+FEATHER_DANCE	Feather Dance	flying	35.0	3000	50
+FEINT_ATTACK_FAST	Feint Attack	dark	11.0	1000	10
+FELL_STINGER	Fell Stinger	bug	45.0	2000	33
+FIRE_BLAST	Fire Blast	fire	140.0	4000	100
+FIRE_FANG_FAST	Fire Fang	fire	13.0	1000	9
+FIRE_PUNCH	Fire Punch	fire	50.0	2000	33
+FIRE_SPIN_FAST	Fire Spin	fire	13.0	1000	9
+FLAMETHROWER	Flamethrower	fire	65.0	2000	50
+FLAME_BURST	Flame Burst	fire	70.0	2500	50
+FLAME_CHARGE	Flame Charge	fire	70.0	4000	33
+FLAME_WHEEL	Flame Wheel	fire	55.0	2500	50
+FLASH_CANNON	Flash Cannon	steel	100.0	2500	100
+FLOWER_TRICK	Flower Trick	grass	75.0	3000	33
+FLY	Fly	flying	90.0	2000	50
+FLYING_PRESS	Flying Press	fighting	115.0	2500	50
+FOCUS_BLAST	Focus Blast	fighting	140.0	3500	100
+FORCE_PALM_FAST	Force Palm	fighting	10.0	1000	16
+FOUL_PLAY	Foul Play	dark	70.0	2000	50
+FREEZE_SHOCK	Freeze Shock	ice	160.0	1500	100
+FRENZY_PLANT	Frenzy Plant	grass	100.0	2500	50
+FROST_BREATH_FAST	Frost Breath	ice	11.0	1000	9
+FURY_CUTTER_FAST	Fury Cutter	bug	4.0	500	8
+FUSION_BOLT	Fusion Bolt	electric	140.0	2000	100
+FUSION_FLARE	Fusion Flare	fire	140.0	2000	100
+FUTURE_SIGHT	Future Sight	psychic	115.0	2500	100
+GEOMANCY_FAST	Geomancy	fairy	20.0	1500	14
+GIGATON_HAMMER	Gigaton Hammer	steel	300.0	3000	100
+GIGA_IMPACT	Giga Impact	normal	200.0	4500	100
+GLACIATE	Glaciate	ice	160.0	2500	100
+GLAIVE_RUSH	Glaive Rush	dragon	105.0	2000	50
+GRASS_KNOT	Grass Knot	grass	90.0	2500	50
+GUNK_SHOT	Gunk Shot	poison	130.0	3000	100
+GUST_FAST	Gust	flying	25.0	2000	20
+GYRO_BALL	Gyro Ball	steel	85.0	3500	50
+HEAT_WAVE	Heat Wave	fire	95.0	3000	100
+HEAVY_SLAM	Heavy Slam	steel	70.0	2000	50
+HEX_FAST	Hex	ghost	8.0	1000	13
+HIDDEN_POWER_BUG_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_DARK_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_DRAGON_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_ELECTRIC_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_FIGHTING_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_FIRE_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_FLYING_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_GHOST_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_GRASS_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_GROUND_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_ICE_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_POISON_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_PSYCHIC_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_ROCK_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_STEEL_FAST	Hidden Power	normal	15.0	1500	15
+HIDDEN_POWER_WATER_FAST	Hidden Power	normal	15.0	1500	15
+HIGH_HORSEPOWER	High Horsepower	ground	105.0	1500	100
+HIGH_JUMP_KICK	High Jump Kick	fighting	90.0	1500	100
+HORN_ATTACK	Horn Attack	normal	45.0	2000	33
+HURRICANE	Hurricane	flying	105.0	2500	100
+HYDRO_CANNON	Hydro Cannon	water	90.0	2000	50
+HYDRO_PUMP	Hydro Pump	water	135.0	3500	100
+HYPER_BEAM	Hyper Beam	normal	150.0	4000	100
+HYPER_FANG	Hyper Fang	normal	80.0	2500	50
+ICE_BEAM	Ice Beam	ice	95.0	3500	50
+ICE_BURN	Ice Burn	ice	90.0	2000	50
+ICE_FANG_FAST	Ice Fang	ice	12.0	1500	20
+ICE_PUNCH	Ice Punch	ice	50.0	2000	33
+ICE_SHARD_FAST	Ice Shard	ice	10.0	1000	10
+ICICLE_SPEAR	Icicle Spear	ice	55.0	2000	33
+ICY_WIND	Icy Wind	ice	65.0	3500	33
+INCINERATE_FAST	Incinerate	fire	32.0	2500	22
+INFESTATION_FAST	Infestation	bug	9.0	1000	13
+IRON_HEAD	Iron Head	steel	60.0	2000	50
+IRON_TAIL_FAST	Iron Tail	steel	14.0	1000	6
+KARATE_CHOP_FAST	Karate Chop	fighting	10.0	1000	13
+KOWTOW_CLEAVE	Kowtow Cleave	dark	85	2000	50
+LAST_RESORT	Last Resort	normal	90.0	3000	50
+LEAFAGE_FAST	Leafage	grass	6.0	500	4
+LEAF_BLADE	Leaf Blade	grass	70.0	2500	33
+LEAF_STORM	Leaf Storm	grass	130.0	2500	100
+LEAF_TORNADO	Leaf Tornado	grass	45.0	3000	33
+LICK_FAST	Lick	ghost	5.0	500	6
+LIQUIDATION	Liquidation	water	70.0	3000	33
+LOCK_ON_FAST	Lock On	normal	2.0	500	10
+LOW_KICK_FAST	Low Kick	fighting	5.0	500	5
+LOW_SWEEP	Low Sweep	fighting	40.0	2000	33
+LUNGE	Lunge	bug	55.0	3000	33
+LUSTER_PURGE	Luster Purge	psychic	100.0	1500	100
+MAGICAL_LEAF_FAST	Magical Leaf	grass	17.0	1500	17
+MAGMA_STORM	Magma Storm	fire	75.0	2500	33
+MAGNET_BOMB	Magnet Bomb	steel	75.0	3000	33
+MEGAHORN	Megahorn	bug	105.0	2000	100
+METAL_CLAW_FAST	Metal Claw	steel	6.0	500	5
+METAL_SOUND_FAST	Metal Sound	steel	4.0	500	6
+METEOR_BEAM	Meteor Beam	rock	140.0	2000	100
+METEOR_MASH	Meteor Mash	steel	100.0	2500	50
+MIND_BLOWN	Mind Blown	fire	130.0	4000	33
+MIRROR_COAT	Mirror Coat	psychic	60.0	2500	50
+MIRROR_SHOT	Mirror Shot	steel	50.0	2500	33
+MIST_BALL	Mist Ball	psychic	105.0	2000	100
+MOONBLAST	Moonblast	fairy	130.0	4000	100
+MOONGEIST_BEAM	Moongeist Beam	ghost	230.0	3000	100
+MUDDY_WATER	Muddy Water	water	45.0	2000	33
+MUD_BOMB	Mud Bomb	ground	60.0	2500	33
+MUD_SHOT_FAST	Mud Shot	ground	4.0	500	6
+MUD_SLAP_FAST	Mud Slap	ground	19.0	1500	13
+MYSTICAL_FIRE	Mystical Fire	fire	60.0	2000	33
+NATURES_MADNESS	Nature's Madness	fairy	90.0	2000	50
+NIGHT_SHADE	Night Shade	ghost	60.0	2500	50
+NIGHT_SLASH	Night Slash	dark	45.0	2000	33
+OBLIVION_WING	Oblivion Wing	flying	85.0	2000	50
+OBSTRUCT	Obstruct	dark	20.0	1500	33
+OCTAZOOKA	Octazooka	water	55.0	2500	50
+OMINOUS_WIND	Ominous Wind	ghost	55.0	2500	33
+ORIGIN_PULSE	Origin Pulse	water	120.0	1500	100
+OUTRAGE	Outrage	dragon	110.0	4000	50
+OVERHEAT	Overheat	fire	160.0	4000	100
+PARABOLIC_CHARGE	Parabolic Charge	electric	70.0	3000	50
+PAYBACK	Payback	dark	95.0	2000	100
+PECK_FAST	Peck	flying	10.0	1000	10
+PETAL_BLIZZARD	Petal Blizzard	grass	110.0	2500	100
+PLASMA_FISTS	Plasma Fists	electric	135.0	3500	50
+PLAY_ROUGH	Play Rough	fairy	90.0	3000	50
+POISON_FANG	Poison Fang	poison	30.0	1500	33
+POISON_JAB_FAST	Poison Jab	poison	13.0	1000	9
+POISON_STING_FAST	Poison Sting	poison	4.0	500	6
+POLTERGEIST	Poltergeist	ghost	140.0	3500	100
+POUND_FAST	Pound	normal	6.0	500	5
+POWDER_SNOW_FAST	Powder Snow	ice	6.0	1000	15
+POWER_GEM	Power Gem	rock	80.0	3000	50
+POWER_UP_PUNCH	Power-Up Punch	fighting	50.0	2000	33
+POWER_WHIP	Power Whip	grass	90.0	2500	50
+PRECIPICE_BLADES	Precipice Blades	ground	120.0	1500	100
+PRESENT_FAST	Present	normal	6.0	1500	23
+PSYBEAM	Psybeam	psychic	65.0	3000	50
+PSYCHIC	Psychic	psychic	95.0	3000	50
+PSYCHIC_FANGS	Psychic Fangs	psychic	25.0	1000	33
+PSYCHO_BOOST	Psycho Boost	psychic	70.0	4000	50
+PSYCHO_CUT_FAST	Psycho Cut	psychic	4.0	500	7
+PSYSHOCK	Psyshock	psychic	60.0	2500	33
+PSYSTRIKE	Psystrike	psychic	95.0	2500	50
+PSYWAVE_FAST	Psywave	psychic	4.0	500	7
+PYRO_BALL	Pyro Ball	fire	150.0	2000	100
+QUICK_ATTACK_FAST	Quick Attack	normal	10.0	1000	13
+RAGE_FIST	Rage Fist	ghost	100.0	3000	50
+RAZOR_LEAF_FAST	Razor Leaf	grass	13.0	1000	7
+RAZOR_SHELL	Razor Shell	water	55.0	1500	33
+ROAR_OF_TIME	Roar of Time	dragon	160.0	2000	100
+ROCK_BLAST	Rock Blast	rock	50.0	2000	33
+ROCK_SLIDE	Rock Slide	rock	75.0	2500	50
+ROCK_SMASH_FAST	Rock Smash	fighting	17.0	1500	12
+ROCK_THROW_FAST	Rock Throw	rock	13.0	1000	8
+ROCK_TOMB	Rock Tomb	rock	65.0	3000	50
+ROCK_WRECKER	Rock Wrecker	rock	110.0	3500	50
+ROLLOUT_FAST	Rollout	rock	15.0	1500	19
+SACRED_FIRE	Sacred Fire	fire	120.0	2500	100
+SACRED_SWORD	Sacred Sword	fighting	50.0	1000	33
+SANDSEAR_STORM	Sandsear Storm	ground	150.0	2500	100
+SAND_ATTACK_FAST	Sand Attack	ground	4.0	500	7
+SAND_TOMB	Sand Tomb	ground	60.0	4000	33
+SCALD	Scald	water	75.0	3500	50
+SCORCHING_SANDS	Scorching Sands	ground	90.0	3000	50
+SCRATCH_FAST	Scratch	normal	6.0	500	4
+SECRET_SWORD	Secret Sword	fighting	120.0	2000	50
+SEED_BOMB	Seed Bomb	grass	55.0	2000	33
+SEED_FLARE	Seed Flare	grass	115.0	2500	100
+SHADOW_BALL	Shadow Ball	ghost	100.0	3000	50
+SHADOW_BONE	Shadow Bone	ghost	85.0	3000	50
+SHADOW_CLAW_FAST	Shadow Claw	ghost	6.0	500	4
+SHADOW_FORCE	Shadow Force	ghost	140.0	2000	100
+SHADOW_PUNCH	Shadow Punch	ghost	35.0	1500	33
+SHADOW_SNEAK	Shadow Sneak	ghost	50.0	3000	33
+SIGNAL_BEAM	Signal Beam	bug	75.0	3000	50
+SILVER_WIND	Silver Wind	bug	65.0	3500	33
+SKULL_BASH	Skull Bash	normal	130.0	3000	100
+SKY_ATTACK	Sky Attack	flying	80.0	2000	50
+SLUDGE	Sludge	poison	50.0	2000	33
+SLUDGE_BOMB	Sludge Bomb	poison	85.0	2500	50
+SLUDGE_WAVE	Sludge Wave	poison	105.0	3000	100
+SMACK_DOWN_FAST	Smack Down	rock	13.0	1000	7
+SNARL_FAST	Snarl	dark	11.0	1000	13
+SNIPE_SHOT	Snipe Shot	water	100.0	3500	33
+SOAK_FAST	Soak	water	6	1000	18
+SOLAR_BEAM	Solar Beam	grass	180.0	5000	100
+SPACIAL_REND	Spacial Rend	dragon	160.0	2500	100
+SPARKLING_ARIA	Sparkling Aria	water	85.0	3000	33
+SPARK_FAST	Spark	electric	4.0	500	6
+SPIRIT_SHACKLE	Spirit Shackle	ghost	70.0	2500	33
+SPLASH_FAST	Splash	water	0	1500	17
+STEEL_WING_FAST	Steel Wing	steel	14.0	1000	8
+STOMP	Stomp	normal	50.0	1500	50
+STONE_EDGE	Stone Edge	rock	105.0	2500	100
+STRUGGLE	Struggle	normal	35.0	2000	0
+STRUGGLE_BUG_FAST	Struggle Bug	bug	15.0	1500	15
+SUBMISSION	Submission	fighting	55.0	2000	50
+SUCKER_PUNCH_FAST	Sucker Punch	dark	5.0	500	6
+SUNSTEEL_STRIKE	Sunsteel Strike	steel	230.0	3000	100
+SUPER_POWER	Superpower	fighting	85.0	3000	50
+SURF	Surf	water	60.0	1500	50
+SWIFT	Swift	normal	65.0	3000	50
+SYNCHRONOISE	Synchronoise	psychic	80.0	2500	50
+TACKLE_FAST	Tackle	normal	5.0	500	5
+TAKE_DOWN_FAST	Take Down	normal	7.0	1000	8
+TECHNO_BLAST_BURN	Techno Blast	fire	120.0	2000	100
+TECHNO_BLAST_CHILL	Techno Blast	ice	120.0	2000	100
+TECHNO_BLAST_DOUSE	Techno Blast	water	120	2000	100
+TECHNO_BLAST_NORMAL	Techno Blast	normal	120.0	2000	100
+TECHNO_BLAST_SHOCK	Techno Blast	electric	120.0	2000	100
+THUNDER	Thunder	electric	100.0	2500	100
+THUNDERBOLT	Thunderbolt	electric	80.0	2500	50
+THUNDER_CAGE	Thunder Cage	electric	220.0	3500	100
+THUNDER_FANG_FAST	Thunder Fang	electric	10.0	1000	13
+THUNDER_PUNCH	Thunder Punch	electric	50.0	2000	33
+THUNDER_SHOCK_FAST	Thunder Shock	electric	4.0	500	7
+TORCH_SONG	Torch Song	fire	100.0	3500	50
+TRAILBLAZE	Trailblaze	grass	65.0	2000	50
+TRIPLE_AXEL	Triple Axel	ice	60.0	2000	33
+TRI_ATTACK	Tri Attack	normal	75.0	2500	50
+TWISTER	Twister	dragon	50.0	3000	33
+UPPER_HAND	Upper Hand	fighting	50.0	2000	33
+VICE_GRIP	Vise Grip	normal	35.0	2000	33
+VINE_WHIP_FAST	Vine Whip	grass	6.0	500	5
+VOLT_SWITCH_FAST	Volt Switch	electric	13.0	1500	20
+VOLT_TACKLE	Volt Tackle	electric	90.0	3500	33
+V_CREATE	V-Create	fire	105.0	3000	33
+WATERFALL_FAST	Waterfall	water	13.0	1000	7
+WATER_GUN_FAST	Water Gun	water	5.0	500	5
+WATER_PULSE	Water Pulse	water	65.0	3000	50
+WATER_SHURIKEN_FAST	Water Shuriken	water	9.0	1000	14
+WEATHER_BALL_FIRE	Weather Ball	fire	55.0	1500	33
+WEATHER_BALL_ICE	Weather Ball	ice	55.0	1500	33
+WEATHER_BALL_NORMAL	Weather Ball	normal	55.0	1500	33
+WEATHER_BALL_ROCK	Weather Ball	rock	55.0	1500	33
+WEATHER_BALL_WATER	Weather Ball	water	55.0	1500	33
+WILDBOLT_STORM	Wildbolt Storm	electric	150.0	2500	100
+WILD_CHARGE	Wild Charge	electric	90.0	2500	50
+WING_ATTACK_FAST	Wing Attack	flying	10.0	1000	11
+WRAP	Wrap	normal	60.0	3000	33
+X_SCISSOR	X-Scissor	bug	45.0	1500	33
+YAWN_FAST	Yawn	normal	0	1500	13
+ZAP_CANNON	Zap Cannon	electric	140.0	3500	100
+ZEN_HEADBUTT_FAST	Zen Headbutt	psychic	11.0	1000	9
+RETURN	Return	normal	25.0	500	33
+FRUSTRATION	Frustration	normal	10.0	2000	33

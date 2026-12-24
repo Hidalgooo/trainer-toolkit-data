@@ -1,0 +1,54 @@
+name: Update data
+
+on:
+  schedule:
+    - cron: '17 5,17 * * *'     # twice a day, UTC
+  workflow_dispatch:            # and by hand, from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the sources
+        run: |
+          mkdir -p "$RUNNER_TEMP/src" && cd "$RUNNER_TEMP/src"
+          get() { curl -fsSL --retry 3 --max-time 180 -o "$1" "https://raw.githubusercontent.com/$2"; }
+          get raids.json bigfoott/ScrapedDuck/data/raids.min.json
+          get master.json pvpoke/pvpoke/master/src/data/gamemaster.min.json
+          get latest.json PokeMiners/game_masters/master/latest/latest.json
+
+      - name: Bring the tables up to date
+        run: |
+          python3 -m pip install --quiet pillow || echo "no pictures this time"
+          python3 make_data.py "$RUNNER_TEMP/src/raids.json" "$RUNNER_TEMP/src/master.json" "$RUNNER_TEMP/src/latest.json"
+
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tables pictures seen.txt news.txt TrainerToolkit-data.json
+          git diff --cached --quiet || { git commit -m "Update data" && git push; }
+
+      - name: Publish, if this data is not out yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          made=$(python3 -c "import json; print(json.load(open('TrainerToolkit-data.json'))['made'])")
+          tag="data-$(echo "$made" | tr -d ':' | tr ' ' '-')"
+          gh release view "$tag" >/dev/null 2>&1 ||
+            gh release create "$tag" TrainerToolkit-data.json --latest --title "Data from $made" --notes-file news.txt
+
+      - name: Ask for a look at anything odd
+        run: |
+          if [ -s new_remarks.txt ]; then
+            echo "Everything else is published. Left out, as the sources do not agree:"
+            cat new_remarks.txt
+            exit 1
+          fi
