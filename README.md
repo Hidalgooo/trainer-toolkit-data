@@ -12,7 +12,8 @@ Twice a day GitHub looks at the sources below. When something changed, it makes 
 - [PvPoke](https://github.com/pvpoke/pvpoke): Pokemon and their moves
 - [PokeMiners](https://github.com/PokeMiners/game_masters): move and Pokemon numbers from the game
 - [PokeAPI sprites](https://github.com/PokeAPI/sprites): pictures
-- [PoGoAPI](https://pogoapi.net): catch rates, special moves, legendaries
+- [PoGoAPI](https://pogoapi.net): special moves, legendaries
+- [Pokemon GO game master archive](https://github.com/pokemongo-dev-contrib/pokemongo-game-master): catch rates
 - [Bulbapedia](https://bulbapedia.bulbagarden.net): raid and max battle history, and Mega Pokemon
 
 A fan-made project, not connected to Niantic, Scopely or The Pokemon Company. Free, without ads.
