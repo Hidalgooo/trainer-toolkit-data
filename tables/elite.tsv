@@ -26,7 +26,7 @@ Sandslash	Night Slash
 Nidoking	Fury Cutter
 Clefable	Pound
 Clefable (Mega)	Pound
-Ninetales	Ember,Fire Blast,Flamethrower
+Ninetales	Ember,Fire Blast,Flamethrower,Energy Ball
 Jigglypuff	Play Rough,Body Slam
 Zubat	Sludge Bomb
 Golbat	Ominous Wind
@@ -58,7 +58,7 @@ Doduo	Swift
 Dodrio	Air Cutter
 Seel	Water Gun,Aqua Jet
 Dewgong	Ice Shard,Aqua Jet,Icy Wind
-Muk	Lick
+Muk	Lick,Acid
 Cloyster	Blizzard
 Gastly	Sucker Punch,Ominous Wind
 Haunter	Lick
@@ -79,8 +79,8 @@ Kangaskhan	Brick Break,Stomp
 Kangaskhan (Mega)	Brick Break,Stomp
 Seadra	Blizzard
 Seaking	Poison Jab,Icy Wind,Drill Run
-Starmie	Tackle
-Starmie (Mega)	Tackle
+Starmie	Tackle,Quick Attack
+Starmie (Mega)	Tackle,Quick Attack
 Scyther	Steel Wing,Bug Buzz
 Jynx	Pound,Ice Punch
 Pinsir	Submission
@@ -91,8 +91,8 @@ Lapras	Ice Shard,Dragon Pulse,Ice Beam
 Eevee	Last Resort,Body Slam
 Vaporeon	Last Resort,Scald
 Jolteon	Last Resort,Zap Cannon
-Flareon	Last Resort,Heat Wave
-Porygon	Tackle,Zen Headbutt,Signal Beam,Psybeam,Discharge
+Flareon	Last Resort,Heat Wave,Superpower
+Porygon	Tackle,Zen Headbutt,Signal Beam,Psybeam,Discharge,Quick Attack
 Omanyte	Rock Tomb,Brine
 Omastar	Rock Throw,Rock Slide
 Kabutops	Fury Cutter
@@ -102,10 +102,10 @@ Zapdos	Thunder Shock
 Moltres	Sky Attack
 Dragonite	Draco Meteor,Dragon Pulse
 Dragonite (Mega)	Draco Meteor,Dragon Pulse
-Mewtwo	Psystrike,Shadow Ball,Hyper Beam
+Mewtwo	Psystrike,Shadow Ball,Hyper Beam,Counter
 Mewtwo (Armored)	Psystrike
-Mewtwo (Mega X)	Psystrike,Shadow Ball,Hyper Beam
-Mewtwo (Mega Y)	Psystrike,Shadow Ball,Hyper Beam
+Mewtwo (Mega X)	Psystrike,Shadow Ball,Hyper Beam,Counter
+Mewtwo (Mega Y)	Psystrike,Shadow Ball,Hyper Beam,Counter
 Meganium	Frenzy Plant
 Typhlosion	Blast Burn
 Feraligatr	Water Gun,Hydro Cannon
@@ -172,9 +172,9 @@ Infernape	Blast Burn
 Empoleon	Hydro Cannon
 Staraptor	Gust
 Staraptor (Mega)	Gust
-Bidoof	Shadow Ball,Thunderbolt,Ice Beam
+Bidoof	Shadow Ball,Thunderbolt,Ice Beam,Superpower
 Luxray	Psychic Fangs
-Roserade	Bullet Seed
+Roserade	Bullet Seed,Weather Ball
 Garchomp	Earth Power
 Garchomp (Mega)	Earth Power
 Lucario	Force Palm
@@ -255,3 +255,28 @@ Quaquaval	Hydro Cannon
 Pawmot	Brick Break
 Annihilape	Rage Fist
 Clodsire	Megahorn
+Audino	Body Slam
+Audino (Mega)	Body Slam
+Chansey	Psybeam
+Cinderace	Blast Burn
+Delibird	Quick Attack
+Exeggutor (Alolan)	Draco Meteor
+Farfetch'd	Cut
+Florges	Chilling Water
+Golem (Alolan)	Rollout
+Grimer	Acid
+Inteleon	Hydro Cannon
+Kirlia	Draining Kiss
+Koffing	Acid
+Magnezone	Magnet Bomb
+Marowak (Alolan)	Shadow Bone
+Ninetales (Alolan)	Chilling Water
+Oinkologne	Mud Slap
+Oinkologne (Female)	Mud Slap
+Pichu	Quick Attack
+Rillaboom	Frenzy Plant
+Sandslash (Alolan)	Shadow Claw
+Staryu	Quick Attack
+Thievul	Icy Wind
+Weezing	Acid
+Zoroark	Sucker Punch
