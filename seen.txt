@@ -1,0 +1,4 @@
+PvP moves of Mimikyu (Busted): not known by that name
+PvP moves of Pyukumuku: ['SOAK', 'MIRROR_COAT', 'none']
+PvP moves of Aegislash (Blade): not known by that name
+PvP moves of Unown: ['HIDDEN_POWER_PSYCHIC', 'STRUGGLE', 'none']

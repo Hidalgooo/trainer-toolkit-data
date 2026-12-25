@@ -1,8 +1,8 @@
 """Brings the tables here up to date and makes the data file for Trainer Toolkit's "Update data" button.
 
-    python3 make_data.py RAIDS.json GAMEMASTER.json LATEST.json EVENTS.json
+    python3 make_data.py RAIDS.json GAMEMASTER.json LATEST.json EVENTS.json GREAT.json ULTRA.json MASTER.json
 
-Only adds and corrects, never removes. Anything two sources do not agree on is left as it is and
+Only adds and corrects, never removes; the PvP moves alone are replaced as a whole. Anything two sources do not agree on is left as it is and
 reported, once, in new_remarks.txt. The file is written again only when something changed.
 """
 import base64, datetime, io, json, os, re, sys, urllib.request
@@ -10,7 +10,7 @@ import base64, datetime, io, json, os, re, sys, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'TrainerToolkit-data.json')
 FILES = ['species.tsv', 'moves.tsv', 'cpm.txt', 'capture.tsv', 'elite.tsv', 'rarity.tsv',
-         'raids_year.txt', 'plus.tsv', 'max.tsv']
+         'raids_year.txt', 'plus.tsv', 'max.tsv', 'pvp.tsv']
 SPRITE = 'https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/%d.png'
 TYPES = set('normal fire water electric grass ice fighting poison ground flying psychic bug rock ghost '
             'dragon dark steel fairy'.split())
@@ -57,7 +57,25 @@ def english(n):
     return f'{region[2]} ({region[1]})' if region else n
 
 
-def main(raids, master, latest, events=None):
+def pvp(leagues, mine, moves):
+    """What PvPoke recommends in each league, the fast move first. Shadow Pokemon only where theirs differ."""
+    found, odd = {}, []
+    for league, ranking in enumerate(leagues):
+        for p in ranking:
+            n, ids = p['speciesName'], (p.get('moveset') or [])[:3]
+            r = mine.get(n.replace(' (Shadow)', ''))
+            if not r:
+                odd.append(f'PvP moves of {n}: not known by that name')
+            elif len(ids) < 2 or ids[0] not in r[5].split(',') or ids[0] + '_FAST' not in moves or \
+                    any(i not in moves or i not in r[6].split(',') + ['RETURN', 'FRUSTRATION'] for i in ids[1:]):
+                odd.append(f'PvP moves of {n}: {ids}')
+            else:
+                found.setdefault(n, ['', '', ''])[league] = ','.join(ids)
+    return [[n, *found[n]] for n in sorted(found)
+            if '(Shadow)' not in n or found[n] != found.get(n.replace(' (Shadow)', ''))], list(dict.fromkeys(odd))
+
+
+def main(raids, master, latest, events=None, *leagues):
     table = {f: rows(f) for f in FILES}
     news, odd = [], []
     have = lines('in_app.txt') | {f[:-4] for f in os.listdir(os.path.join(HERE, 'pictures', 'sil')) if f.endswith('.png')}
@@ -175,6 +193,22 @@ def main(raids, master, latest, events=None):
                     table['max.tsv'].append(['boss', n, kind, stars])
                     news.append(f'new max boss: {kind} {n}')
 
+    # PvPoke works these out anew now and then, so here the newest list counts. A broken one does not.
+    if len(leagues) == 3 and all(os.path.exists(l) for l in leagues):
+        new, strange = pvp([load(l) for l in leagues], mine, known)
+        odd += strange
+        old = {r[0]: r for r in table['pvp.tsv']}
+        if len(new) < 500 or len(new) < len(old) * 0.9:
+            odd.append(f'PvP moves: only {len(new)} Pokemon, there were {len(old)}')
+        else:
+            changed = [r[0] for r in new if r != old.get(r[0])]
+            if changed:
+                news.append(f'PvP moves of {len(changed)} Pokemon: ' + ', '.join(changed[:20]) +
+                            (' and more' if len(changed) > 20 else ''))
+            table['pvp.tsv'] = new
+    else:
+        odd.append('PvP moves: PvPoke\'s lists were not there')
+
     text = {f: ''.join('\t'.join(r) + '\n' for r in t) for f, t in table.items()}
     pictures = {}
     for kind in ('img', 'sil'):
@@ -205,4 +239,4 @@ def main(raids, master, latest, events=None):
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:5])
+    main(*sys.argv[1:8])

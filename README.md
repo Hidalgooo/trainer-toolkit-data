@@ -9,7 +9,7 @@ Twice a day GitHub looks at the sources below. When something changed, it makes 
 ## Thanks to
 
 - [Leek Duck](https://leekduck.com), by way of [ScrapedDuck](https://github.com/bigfoott/ScrapedDuck): raid and max battle bosses
-- [PvPoke](https://github.com/pvpoke/pvpoke): Pokemon and their moves
+- [PvPoke](https://github.com/pvpoke/pvpoke): Pokemon, their moves and the best PvP moves
 - [PokeMiners](https://github.com/PokeMiners/game_masters): move and Pokemon numbers from the game
 - [PokeAPI sprites](https://github.com/PokeAPI/sprites): pictures
 - [PoGoAPI](https://pogoapi.net): special moves, legendaries

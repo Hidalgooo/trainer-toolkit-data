@@ -23,12 +23,15 @@ jobs:
           get raids.json bigfoott/ScrapedDuck/data/raids.min.json
           get events.json bigfoott/ScrapedDuck/data/events.min.json
           get master.json pvpoke/pvpoke/master/src/data/gamemaster.min.json
+          for cp in 1500 2500 10000; do
+            get "pvp$cp.json" "pvpoke/pvpoke/master/src/data/rankings/all/overall/rankings-$cp.json" || rm -f "pvp$cp.json"
+          done
           get latest.json PokeMiners/game_masters/master/latest/latest.json
 
       - name: Bring the tables up to date
         run: |
           python3 -m pip install --quiet pillow || echo "no pictures this time"
-          python3 make_data.py "$RUNNER_TEMP/src/raids.json" "$RUNNER_TEMP/src/master.json" "$RUNNER_TEMP/src/latest.json" "$RUNNER_TEMP/src/events.json"
+          python3 make_data.py "$RUNNER_TEMP/src/raids.json" "$RUNNER_TEMP/src/master.json" "$RUNNER_TEMP/src/latest.json" "$RUNNER_TEMP/src/events.json" "$RUNNER_TEMP/src/pvp1500.json" "$RUNNER_TEMP/src/pvp2500.json" "$RUNNER_TEMP/src/pvp10000.json"
 
       - name: Save
         run: |
