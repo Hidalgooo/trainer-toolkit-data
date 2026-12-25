@@ -1,6 +1,6 @@
 """Brings the tables here up to date and makes the data file for Trainer Toolkit's "Update data" button.
 
-    python3 make_data.py RAIDS.json GAMEMASTER.json LATEST.json
+    python3 make_data.py RAIDS.json GAMEMASTER.json LATEST.json EVENTS.json
 
 Only adds and corrects, never removes. Anything two sources do not agree on is left as it is and
 reported, once, in new_remarks.txt. The file is written again only when something changed.
@@ -51,7 +51,13 @@ def picture(number, have):
         return '0'
 
 
-def main(raids, master, latest):
+def english(n):
+    """'Alolan Sandshrew' as our tables write it: 'Sandshrew (Alolan)'."""
+    region = re.match(r'(Alolan|Galarian|Hisuian|Paldean) (.+)$', n)
+    return f'{region[2]} ({region[1]})' if region else n
+
+
+def main(raids, master, latest, events=None):
     table = {f: rows(f) for f in FILES}
     news, odd = [], []
     have = lines('in_app.txt') | {f[:-4] for f in os.listdir(os.path.join(HERE, 'pictures', 'sil')) if f.endswith('.png')}
@@ -145,9 +151,7 @@ def main(raids, master, latest):
         mega = re.match(r'(Mega|Primal) (.+?)( [XY])?$', n)
         if mega:
             n = f"{mega[2]} ({mega[1]}{mega[3] or ''})"
-        region = re.match(r'(Alolan|Galarian|Hisuian|Paldean) (.+)$', n)
-        if region:
-            n = f'{region[2]} ({region[1]})'
+        n = english(n)
         tier = ('S' if 'super' in b['tier'].lower() else 'M') if mega else b['tier'][:1]
         if n not in mine or tier not in tuple('135MS'):
             odd.append(f"raid boss {b['name']} ({b['tier']}) is not known by that name")
@@ -155,6 +159,21 @@ def main(raids, master, latest):
             had.add((n, shadow))
             table['raids_year.txt'].append([n, tier, shadow])
             news.append(f'new raid boss: {"Shadow " if shadow else ""}{n} ({b["tier"]})')
+
+    # Max battles in the calendar: "Dynamax Magikarp during Max Monday", "Gigantamax X Max Battle Day".
+    maxed = {(r[1], r[2]) for r in table['max.tsv'] if r[0] == 'boss'}
+    legends = {n for r in table['rarity.tsv'] if r[0] == 'legendary' for n in r[1].split(',')}
+    for e in load(events) if events else []:
+        for kind, some in re.findall(r'(Dynamax|Gigantamax) (.+?)(?= during| Max | Special|$)', e.get('name', '')):
+            for n in re.split(r',? and |, ', re.sub(r'(Dynamax|Gigantamax) ', '', some)):
+                n = english(n.strip())
+                if n not in mine:
+                    odd.append(f"max boss {kind} {n} is not known by that name")
+                elif (n, kind) not in maxed:
+                    maxed.add((n, kind))
+                    stars = '6' if kind == 'Gigantamax' else '5' if n.split(' (')[0] in legends else '0'
+                    table['max.tsv'].append(['boss', n, kind, stars])
+                    news.append(f'new max boss: {kind} {n}')
 
     text = {f: ''.join('\t'.join(r) + '\n' for r in t) for f, t in table.items()}
     pictures = {}
@@ -186,4 +205,4 @@ def main(raids, master, latest):
 
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])

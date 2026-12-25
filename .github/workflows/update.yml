@@ -21,13 +21,14 @@ jobs:
           mkdir -p "$RUNNER_TEMP/src" && cd "$RUNNER_TEMP/src"
           get() { curl -fsSL --retry 3 --max-time 180 -o "$1" "https://raw.githubusercontent.com/$2"; }
           get raids.json bigfoott/ScrapedDuck/data/raids.min.json
+          get events.json bigfoott/ScrapedDuck/data/events.min.json
           get master.json pvpoke/pvpoke/master/src/data/gamemaster.min.json
           get latest.json PokeMiners/game_masters/master/latest/latest.json
 
       - name: Bring the tables up to date
         run: |
           python3 -m pip install --quiet pillow || echo "no pictures this time"
-          python3 make_data.py "$RUNNER_TEMP/src/raids.json" "$RUNNER_TEMP/src/master.json" "$RUNNER_TEMP/src/latest.json"
+          python3 make_data.py "$RUNNER_TEMP/src/raids.json" "$RUNNER_TEMP/src/master.json" "$RUNNER_TEMP/src/latest.json" "$RUNNER_TEMP/src/events.json"
 
       - name: Save
         run: |
