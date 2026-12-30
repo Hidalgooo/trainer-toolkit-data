@@ -436,3 +436,7 @@ Rolycoly	1
 Sudowoodo	3	
 Tangrowth	3	
 Clodsire	3	
+Jigglypuff	1	
+Hoothoot	1	
+Primeape	3	
+Absol	3	

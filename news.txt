@@ -1,1 +1,4 @@
-36 more moves are marked as Elite TM or event only, such as Counter on Mewtwo
+new raid boss: Jigglypuff (1-Star Raids)
+new raid boss: Hoothoot (1-Star Raids)
+new raid boss: Primeape (3-Star Raids)
+new raid boss: Absol (3-Star Raids)
