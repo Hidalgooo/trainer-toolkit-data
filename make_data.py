@@ -57,6 +57,21 @@ def english(n):
     return f'{region[2]} ({region[1]})' if region else n
 
 
+DRESS = set('hat cap beanie visor crown ribbon bow scarf bandana glasses sunglasses goggles mask headband hoodie '
+            'jacket coat cape kimono outfit costume costumed'.split())
+
+
+def undressed(n, mine):
+    """'Party Top Hat Pikachu' battles as Pikachu. Only with a piece of clothing right before a name we
+    know, so that a new form or region still gets a look."""
+    words = n.split(' ')
+    for i in range(1, len(words)):
+        bare = english(' '.join(words[i:]))
+        if bare in mine and words[i - 1].lower() in DRESS:
+            return bare
+    return n
+
+
 def pvp(leagues, mine, moves):
     """What PvPoke recommends in each league, the fast move first. Shadow Pokemon only where theirs differ."""
     found, odd = {}, []
@@ -170,6 +185,8 @@ def main(raids, master, latest, events=None, *leagues):
         if mega:
             n = f"{mega[2]} ({mega[1]}{mega[3] or ''})"
         n = english(n)
+        if n not in mine and not mega:
+            n = undressed(n, mine)
         tier = ('S' if 'super' in b['tier'].lower() else 'M') if mega else b['tier'][:1]
         if n not in mine or tier not in tuple('135MS'):
             odd.append(f"raid boss {b['name']} ({b['tier']}) is not known by that name")
